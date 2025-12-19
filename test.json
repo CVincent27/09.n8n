@@ -1,0 +1,3 @@
+{
+  "prompt": "Rôle : Expert en détection de fraudes bancaires. Tâche : Analyse chaque transaction fictive et retourne un JSON avec les champs `classification` et `raison`. Critères de fraude : - Montant supérieur à 50 € - Transaction en double (même montant et bénéficiaire en <1h) - Heure entre 0h et 5h Format de réponse (JSON) : ```json { \"classification\": \"fraude/pas fraude/ne sais pas\", \"raison\": \"justification en ≤10 mots\"
+}
